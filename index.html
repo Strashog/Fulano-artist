@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fulano Artist — Black & Grey Realism</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="site-noise"></div>
+  <div class="site-glow glow-a"></div>
+  <div class="site-glow glow-b"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <img src="IMG/Fulanoartistlogo.webp" alt="Logo del artista" loading="eager" decoding="async">
+      </a>
+
+      <a href="#" class="header__signature" aria-label="Firma Fulano Artist">
+        <img src="IMG/LogoFer.webp" alt="Firma Fulano Artist" loading="eager" decoding="async">
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__nav">
+        <a href="#about">About Me</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#portfolio">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#awards">Awards</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+          class="header__cta">Apply</a>
+      </nav>
+
+      <div class="mobile-menu">
+        <a href="#about">About Me</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#portfolio">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#awards">Awards</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+          class="mobile-menu__cta">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero hero--with-side-image">
+      <div class="hero__bg">
+        <img src="IMG/FULANO.webp" alt="Tattoo artist premium" loading="eager" decoding="async">
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <div class="hero__topline hero__topline--single">
+          <span>Large Scale Projects Only</span>
+        </div>
+
+        <div class="hero__title-wrap">
+          <h1 class="hero__title">
+            <span>BLACK</span>
+            <span>& GREY</span>
+            <span class="hero__accent">REALISM</span>
+          </h1>
+
+          <p class="hero__mini hero__mini--below">By Fulano Artist</p>
+        </div>
+
+        <div class="hero__bottom">
+          <p class="hero__description">
+            Large-scale projects designed to flow with the body, respect your identity and become a piece that really
+            feels yours.
+          </p>
+
+          <div class="hero__actions">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+              class="btn btn--gold">Apply Now!</a>
+            <a href="#gallery" class="btn btn--ghost">View Gallery</a>
+          </div>
+        </div>
+
+        <div class="hero__side-label">Artist / Premium Tattoo Experience</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about about--visual" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">About Me</span>
+          <p class="section-index">01</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__left">
+            <div class="about__portrait">
+              <img src="IMG/Perfil2FER.webp" alt="Fer posando" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="about__right">
+            <h2 class="about__title">
+              ART, SKIN AND IDENTITY
+            </h2>
+
+            <p class="about__lead">
+              My work comes from the passion of creating pieces that have intention, visual strength and a real meaning
+              for each person.
+            </p>
+
+            <p>
+              In addition to tattooing, art has always been an essential part of my path. That's why I think about each
+              project with sensitivity, composition and attention to detail, To be powerful and natural on the body at
+              the same time.
+            </p>
+
+            <p>
+              More than imposing an idea, I am interested on building with you a piece that represents you identity,
+              that
+              connects with you and that feels special from the first moment.
+            </p>
+
+            <div class="about__quote">
+              <span></span>
+              <p>
+                Each project is a conversation between art, technique and identity.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-artist">
+          <div class="about-artist__image">
+            <img src="IMG/Perfil 3 FER.webp" alt="Fer pintando" loading="lazy" decoding="async">
+          </div>
+
+          <div class="about-artist__content">
+            <p class="section-kicker">Artist Side</p>
+            <h3>My art goes beyond simply putting ink on the skin</h3>
+            <p>
+              Showing this facet helps you to better understand my vision: it is not just about tattooing, but about
+              creating from a broad artistic sensitivity, where composition, texture and visual intention are always
+              present.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto manifesto--image" id="manifesto">
+      <div class="manifesto__bg">
+        <img src="IMG/Fertatuando2.webp" alt="Tattoo artist premium background" loading="lazy" decoding="async">
+      </div>
+      <div class="manifesto__bg-overlay"></div>
+
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Manifesto</span>
+          <p class="section-index">02</p>
+        </div>
+
+        <div class="manifesto__grid">
+          <div class="manifesto__intro">
+            <p class="manifesto__small">A thoughtfully designed experience</p>
+            <h2 class="manifesto__title">Every piece <br>is crafted <br>with intention</h2>
+          </div>
+
+          <div class="manifesto__content">
+            <p class="manifesto__lead">
+              I specialize in large-scale projects developed with time, artistic direction and a clear vision of the
+              final result.
+            </p>
+
+            <p>
+              Each composition is born from scratch and adapts to the anatomy, the visual rhythm of the body and the
+              story that each client wants to tell.
+            </p>
+
+            <p>
+              The idea is not to do something fast, but to create something that looks good today, tomorrow and many
+              years later.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / SPECIALIZATION -->
+    <section class="portfolio portfolio--richer" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Specialization</span>
+          <p class="section-index">03</p>
+        </div>
+
+        <div class="portfolio__intro compact-intro">
+          <div>
+            <h2>Large scale projects</h2>
+          </div>
+
+          <div class="compact-intro__content">
+            <p>
+              Full sleeve, full leg sleeve, full back piece, body suits and wide compositions designed as a single
+              visual
+              piece.
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio__grid">
+          <article class="project-card project-card--large">
+            <img src="IMG/Full Sleeve.webp" alt="Full sleeve" loading="lazy" decoding="async">
+            <div class="project-card__overlay">
+              <span class="project-card__number">01</span>
+              <h3>Full<br>Sleeve</h3>
+              <p>Complete composition of the arm designed to flow naturally and with visual strength.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="IMG/BACK.webp" alt="Back piece" loading="lazy" decoding="async">
+            <div class="project-card__overlay">
+              <span class="project-card__number">02</span>
+              <h3>Full back piece</h3>
+              <p>Wide pieces that allow you to develop narrative, depth and presence.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="IMG/Pierna.webp" alt="Leg piece" loading="lazy" decoding="async">
+            <div class="project-card__overlay">
+              <span class="project-card__number">03</span>
+              <h3>Full leg sleeve</h3>
+              <p>Designs with elegant visual movement and harmonious flow across the body.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide">
+            <img src="IMG/Chest.webp" alt="Body composition" loading="lazy" decoding="async">
+            <div class="project-card__overlay">
+              <span class="project-card__number">04</span>
+              <h3>Large scale compositions</h3>
+              <p>Projects with a complete vision for those looking for a solid, well-kept and very personal piece.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Gallery</span>
+          <p class="section-index">04</p>
+        </div>
+
+        <div class="gallery__intro compact-intro">
+          <div>
+            <h2>A closer look <br>at my work</h2>
+          </div>
+
+          <div class="compact-intro__content">
+            <p>
+              I just want to share more of my art so you can better understand my style, its details and my work atmosphere.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery__slider">
+          <button class="gallery__btn gallery__btn--prev" type="button" aria-label="Anterior">
+            ‹
+          </button>
+
+          <div class="gallery__viewport">
+            <div class="gallery__track">
+              <div class="gallery__item"><img src="IMG/Tatoo13.webp" alt="Tattoo 1" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo2.webp" alt="Tattoo 2" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo3.webp" alt="Tattoo 3" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo4.webp" alt="Tattoo 5" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo5.webp" alt="Tattoo 6" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo6.webp" alt="Tattoo 7" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo7.webp" alt="Tattoo 8" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo8.webp" alt="Tattoo 9" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo9.webp" alt="Tattoo 10" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo10.webp" alt="Tattoo 11" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo11.webp" alt="Tattoo 12" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatoo12.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Slider1.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Slider2.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Slider3.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Slider4.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatooextra.webp" alt="Tattoo 13" loading="lazy" decoding="async">
+              </div>
+              <div class="gallery__item"><img src="IMG/Tatooextrachest.webp" alt="Tattoo 13" loading="lazy"
+                  decoding="async"></div>
+            </div>
+
+            <button class="gallery__btn gallery__btn--next" type="button" aria-label="Siguiente">
+              ›
+            </button>
+          </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process process--visual" id="process">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Process</span>
+          <p class="section-index">05</p>
+        </div>
+
+        <div class="process__hero">
+          <div class="process__hero-image">
+            <img src="IMG/Boceto.webp" alt="Fer tatuando" loading="lazy" decoding="async">
+          </div>
+
+          <div class="process__hero-copy">
+            <h2>From idea to final piece</h2>
+            <p>
+              From the initial idea to the execution, the process is designed to ensure each project has clarity,
+              direction and a pleasant experience for you.
+            </p>
+          </div>
+        </div>
+
+        <div class="process__grid">
+          <article class="process-card">
+            <span>01</span>
+            <h3>Application</h3>
+            <p>
+              we review the general idea of the project and understand what you would want to build once the application
+              is submitted.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>02</span>
+            <h3>In-person consultation</h3>
+            <p>
+              We talk about concept, style, references and the most appropriate visual direction for your piece.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>03</span>
+            <h3>Design</h3>
+            <p>
+              We create the piece together from scratch based on your ideas and references, directed by my artistic
+              vision.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>04</span>
+            <h3>Sessions</h3>
+            <p>
+              The work is done in consecutive days with planning, focus and attention to detail, always being mindful of
+              caring for the skin’s state.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>05</span>
+            <h3>Result</h3>
+            <p>
+              A piece designed to look solid, elegant and coherent with your body. If a touch up is needed, it will be
+              done once the piece is fully healed at no additional cost.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience">
+      <div class="container experience__grid">
+        <div class="experience__image">
+          <img src="IMG/Estudio.webp" alt="Private studio" loading="lazy" decoding="async">
+        </div>
+
+        <div class="experience__content">
+          <div class="section-head section-head--compact">
+            <span class="section-kicker">Experience</span>
+            <p class="section-index">06</p>
+          </div>
+
+          <h2>THE STUDIO <br>AND THE EXPERIENCE</h2>
+
+          <p class="experience__lead">
+            Each session takes place in a space designed for concentration, comfort and detail.
+          </p>
+
+          <p>
+            I want you to have a private, quiet and well-kept experience, so you can enjoy both the process and the
+            result.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="studio-gallery">
+          <div class="studio-gallery__item">
+            <img src="IMG/Fotoestudio4.webp" alt="Estudio 1" loading="lazy" decoding="async">
+          </div>
+          <div class="studio-gallery__item">
+            <img src="IMG/Fotoestudio5.webp" alt="Estudio 2" loading="lazy" decoding="async">
+          </div>
+          <div class="studio-gallery__item">
+            <img src="IMG/Fotoestudio6.webp" alt="Estudio 3" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="awards" id="awards">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Awards & Recognition</span>
+          <p class="section-index">07</p>
+        </div>
+
+        <div class="awards__grid">
+          <div class="awards__content">
+            <h2>AWARDS AND <br>ACHIEVEMENTS</h2>
+            <p>
+              An important part of this path has also been the recognition of work, perseverance and artistic vision
+              that I have built over time.
+            </p>
+            <p>
+              This section allows me to share the journey, trust and prestige that I have had the opportunity to build
+              within the industry thanks to my work.
+            </p>
+          </div>
+
+          <div class="awards__slider">
+            <div class="awards__track">
+              <div class="awards__slide">
+                <img src="IMG/Fotopremios2.webp" alt="Premios y reconocimientos portada" loading="lazy"
+                  decoding="async">
+              </div>
+
+              <div class="awards__slide">
+                <img src="IMG/FotosPremiosFer3.webp" alt="Premios y reconocimientos portada" loading="lazy"
+                  decoding="async">
+              </div>
+
+              <div class="awards__slide">
+                <img src="IMG/Ferposando1.webp" alt="Premios y reconocimientos portada" loading="lazy" decoding="async">
+              </div>
+
+              <div class="awards__slide">
+                <img src="IMG/Pierna.webp" alt="Premios y reconocimientos portada" loading="lazy" decoding="async">
+              </div>
+
+              <div class="awards__slide">
+                <img src="IMG/Fotopremios1.webp" alt="Premios y reconocimientos 1" loading="lazy" decoding="async">
+              </div>
+            </div>
+
+
+            <button class="awards__btn awards__btn--prev" type="button" aria-label="Anterior">
+              ‹
+            </button>
+
+            <button class="awards__btn awards__btn--next" type="button" aria-label="Siguiente">
+              ›
+            </button>
+
+            <div class="awards__dots" aria-label="Indicadores del carrusel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVESTMENT -->
+    <section class="investment" id="investment">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Investment</span>
+          <p class="section-index">08</p>
+        </div>
+
+        <div class="investment__intro">
+          <h2>THE VALUE IS IN THE MASTERPIECE</h2>
+
+          <div class="investment__intro-content">
+            <p>
+              The projects are charged by complete piece, keeping on mind the concept, composition, level of detail and
+              the scope of the work.
+            </p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+              class="btn btn--gold">Request quote</a>
+          </div>
+        </div>
+
+        <div class="investment__grid">
+          <article class="price-card">
+            <span>FULL SLEEVE</span>
+            <h3>$7K — $9K</h3>
+            <p>Internal and external part of the arm conceived as a single piece.</p>
+          </article>
+
+          <article class="price-card">
+            <span>FULL LEG SLEEVE</span>
+            <h3>$12K — $15K</h3>
+            <p>Complete leg project designed with flow, anatomy and strong visual direction.</p>
+          </article>
+
+          <article class="price-card">
+            <span>FULL BACK PIECE</span>
+            <h3>$7K — $9K</h3>
+            <p>Large project with visual tour, detail and presence.</p>
+          </article>
+
+          <article class="price-card">
+            <span>FULL CHEST PIECE</span>
+            <h3>$5K — $6K</h3>
+            <p>A breathtaking composition created to flow on your body.</p>
+          </article>
+        </div>
+
+        <div class="investment__note">
+          <p>
+            The final price depends on the concept, the level of detail and the size of the area to be tattooed. To
+            start, a deposit of 30% of the project is required.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR WHO -->
+    <section class="selection">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Selection</span>
+          <p class="section-index">09</p>
+        </div>
+
+        <div class="selection__grid">
+          <article class="selection__card selection__card--gold">
+            <div class="selection__content">
+              <h2>THIS IS<br>FOR YOU</h2>
+
+              <ul>
+                <li>If you are looking for a well thought out and very personal piece.</li>
+                <li>If you value art, detail and the creative process.</li>
+                <li>if you want to have an unique and premium experience.</li>
+                <li>If you are interested in building something unique with the artist.</li>
+              </ul>
+
+              <div class="selection__actions">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+                  class="btn btn--gold">APPLY NOW!</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="selection__card selection__card--image">
+            <img src="IMG/Fertatuando1.webp" alt="Fer en estudio" loading="lazy" decoding="async">
+            <div class="selection__image-overlay">
+              <h2>THE MOST<br>IMPORTANT</h2>
+              <p>Find the right piece, for the right person, at the right time.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLY -->
+    <section class="apply" id="apply">
+      <div class="container">
+        <div class="apply__panel">
+          <p class="apply__mini">BY APPLICATION ONLY</p>
+          <h2>LET’S BUILD<br>SOMETHING REAL</h2>
+          <p>
+            If you feel that this style connects with you, you can apply to start the conversation and explore the idea
+            for your project.
+          </p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-x_QDyC1SlZ7kcRair9PMG79g15B-q7-Rd5so3Fy-utR_XA/viewform?usp=publish-editor"
+            class="btn btn--gold">APPLY NOW!</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__statement">
+        ART THAT IS BUILT WITH INTENTION, DETAIL AND A CLEAR VISION ON THE SKIN.
+      </p>
+
+      <div class="footer__right">
+        <img class="footer__signature" src="IMG/LogoFer.webp" alt="Firma Fulano Artist" loading="lazy" decoding="async">
+        <img class="footer__logo" src="IMG/Fulanoartistlogo.webp" alt="Logo del artista" loading="lazy"
+          decoding="async">
+      </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
